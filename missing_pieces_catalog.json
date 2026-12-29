@@ -20,7 +20,7 @@
       "colors": [
         "#F4EEDD"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_top_001.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_top_001.png",
       "affiliateUrl": "https://www.zara.com/ma/en/search?searchTerm=cream+knit+sweater&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -29,7 +29,7 @@
         "warm_palette"
       ],
       "partnerName": "Zara Maroc",
-      "description": "Soft fine-gauge knit in warm ecru cream that bridges dark denim and tailored trousers effortlessly."
+      "description": "Fine-gauge relaxed knitwear in a soft cream tone that bridges dark denim and tailored trousers effortlessly."
     },
     {
       "id": "mp_top_002",
@@ -47,7 +47,7 @@
       "colors": [
         "#FFFFFF"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_top_002.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_top_002.png",
       "affiliateUrl": "https://www.massimodutti.com/ma/search?q=white+poplin+shirt&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -56,7 +56,7 @@
         "layering_piece"
       ],
       "partnerName": "Massimo Dutti Maroc",
-      "description": "100% crisp cotton poplin with a structured spread collar. Essential foundation for office tailoring or smart casual looks."
+      "description": "Pure crisp cotton with a structured spread collar. Essential foundation for any tailoring or relaxed smart ensemble."
     },
     {
       "id": "mp_top_003",
@@ -66,7 +66,7 @@
       "currency": "MAD",
       "category": "Top",
       "subCategory": "T-Shirt",
-      "targetGender": "unisex",
+      "targetGender": "menswear",
       "styleVibes": [
         "Minimalist",
         "Streetwear",
@@ -75,7 +75,7 @@
       "colors": [
         "#1A1A1A"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_top_003.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_top_003.png",
       "affiliateUrl": "https://www.jackjones.com/fr-ma/search?q=t-shirt+noir+boxy&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -83,7 +83,7 @@
         "top_gap"
       ],
       "partnerName": "Jack & Jones Maroc",
-      "description": "Heavyweight dense organic cotton jersey. Holds a clean architectural silhouette beneath open shirts and jackets."
+      "description": "Dense combed jersey cotton with a boxy drape. Holds a sharp silhouette beneath open overshirts and jackets."
     },
     {
       "id": "mp_top_004",
@@ -102,7 +102,7 @@
         "#1E2A38",
         "#FFFFFF"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_top_004.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_top_004.png",
       "affiliateUrl": "https://shop.mango.com/ma/fr/search?kw=t-shirt+rayures+marine&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -110,7 +110,7 @@
         "cool_palette"
       ],
       "partnerName": "Mango Maroc",
-      "description": "Mediterranean nautical stripes in deep navy and optical white. Adds instant texture to solid neutral separates."
+      "description": "Classic nautical stripes in deep navy and optical white. Adds crisp visual texture to neutral separates."
     },
     {
       "id": "mp_top_005",
@@ -128,7 +128,7 @@
       "colors": [
         "#F8F6F0"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_top_005.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_top_005.png",
       "affiliateUrl": "https://www.massimodutti.com/ma/search?q=fluid+draped+blouse&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -137,7 +137,7 @@
         "layering_piece"
       ],
       "partnerName": "Massimo Dutti Maroc",
-      "description": "Fluid draped blouse with a refined neckline. Transitions seamlessly from Casablanca office hours to evening dinners."
+      "description": "Fluid satin-finish blouse with a subtle draped neckline. Moves seamlessly from daytime tailoring to evening looks."
     },
     {
       "id": "mp_top_006",
@@ -155,7 +155,7 @@
       "colors": [
         "#808080"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_top_006.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_top_006.png",
       "affiliateUrl": "https://www.bershka.com/ma/q/sweat%20capuche%20gris?utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -163,7 +163,7 @@
         "street_anchor"
       ],
       "partnerName": "Bershka Maroc",
-      "description": "Structured heavyweight cotton-blend terry in heather grey with dropped shoulders for clean relaxed proportions."
+      "description": "Boxy French terry fleece in heather grey with dropped shoulders for effortless streetwear proportions."
     },
     {
       "id": "mp_bot_001",
@@ -181,7 +181,7 @@
       "colors": [
         "#2C3539"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_bot_001.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_bot_001.png",
       "affiliateUrl": "https://www.zara.com/ma/en/search?searchTerm=wide+pleated+trousers+charcoal&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -189,7 +189,7 @@
         "neutral_foundation"
       ],
       "partnerName": "Zara Maroc",
-      "description": "Fluid drape charcoal twill with twin front pleats and an architectural wide-leg silhouette."
+      "description": "Fluid drape tailored twill with twin front pleats and an architectural wide-leg silhouette."
     },
     {
       "id": "mp_bot_002",
@@ -199,7 +199,7 @@
       "currency": "MAD",
       "category": "Bottom",
       "subCategory": "Jeans",
-      "targetGender": "unisex",
+      "targetGender": "menswear",
       "styleVibes": [
         "Minimalist",
         "Relaxed Casual",
@@ -208,7 +208,7 @@
       "colors": [
         "#1B263B"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_bot_002.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_bot_002.png",
       "affiliateUrl": "https://www.jackjones.com/fr-ma/search?q=jean+droit+indigo&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -217,7 +217,7 @@
         "denim_anchor"
       ],
       "partnerName": "Jack & Jones Maroc",
-      "description": "Clean deep-indigo rigid straight denim. The foundational everyday trouser for sneakers, loafers, and boots."
+      "description": "Structured rigid dark indigo denim with a clean straight leg. Foundational bottom for boots and court sneakers."
     },
     {
       "id": "mp_bot_003",
@@ -235,7 +235,7 @@
       "colors": [
         "#C2B280"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_bot_003.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_bot_003.png",
       "affiliateUrl": "https://www.jackjones.com/fr-ma/search?q=chino+beige+khaki&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -244,7 +244,7 @@
         "neutral_foundation"
       ],
       "partnerName": "Jack & Jones Maroc",
-      "description": "Crisp stretch-cotton twill in balanced warm khaki that pairs instantly with white, black, and navy tops."
+      "description": "Crisp washed stretch-cotton twill in a balanced warm tan hue that pairs instantly with black, white, and navy tops."
     },
     {
       "id": "mp_bot_004",
@@ -262,7 +262,7 @@
       "colors": [
         "#E8DCC4"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_bot_004.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_bot_004.png",
       "affiliateUrl": "https://shop.mango.com/ma/fr/search?kw=pantalon+lin+beige&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -271,7 +271,7 @@
         "neutral_foundation"
       ],
       "partnerName": "Mango Maroc",
-      "description": "Breathable sand linen blend with pressed front creases, ideal for warm Moroccan afternoons and clean tailoring."
+      "description": "Breathable linen-blend trousers with crisp pressed creases for effortless Mediterranean and warm-weather tailoring."
     },
     {
       "id": "mp_bot_005",
@@ -289,7 +289,7 @@
       "colors": [
         "#4B5320"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_bot_005.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_bot_005.png",
       "affiliateUrl": "https://www.pullandbear.com/ma/fr/q/pantalon%20cargo%20kaki?utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -297,7 +297,7 @@
         "cool_palette"
       ],
       "partnerName": "Pull&Bear Maroc",
-      "description": "Structured olive cotton ripstop with utility flap pockets for sharp streetwear silhouette contrast."
+      "description": "Durable cotton ripstop with articulated knees and utility cargo pockets for sharp streetwear silhouette contrast."
     },
     {
       "id": "mp_sho_001",
@@ -316,7 +316,7 @@
       "colors": [
         "#FFFFFF"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_sho_001.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_sho_001.png",
       "affiliateUrl": "https://www.zara.com/ma/en/search?searchTerm=minimalist+white+sneakers&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -324,7 +324,7 @@
         "neutral_foundation"
       ],
       "partnerName": "Zara Maroc",
-      "description": "Clean monochrome low-top sneaker with tonal cupsole. The single most versatile footwear anchor in modern casual wear."
+      "description": "Smooth crisp white leather upper with tonal cupsole. The single most versatile footwear anchor in modern casual wear."
     },
     {
       "id": "mp_sho_002",
@@ -342,7 +342,7 @@
       "colors": [
         "#1C1C1C"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_sho_002.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_sho_002.png",
       "affiliateUrl": "https://www.massimodutti.com/ma/search?q=chelsea+boots+black&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -350,7 +350,7 @@
         "weather_cold"
       ],
       "partnerName": "Massimo Dutti Maroc",
-      "description": "Smooth black cowhide leather with elastic side gussets and rugged track soles. Elevates wide trousers and raw denim."
+      "description": "Full-grain cowhide leather with rugged track lug soles. Elevates cropped trousers and raw denim across seasons."
     },
     {
       "id": "mp_sho_003",
@@ -368,7 +368,7 @@
       "colors": [
         "#6E473B"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_sho_003.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_sho_003.png",
       "affiliateUrl": "https://www.massimodutti.com/ma/search?q=suede+penny+loafers+brown&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -377,7 +377,7 @@
         "smart_tailored"
       ],
       "partnerName": "Massimo Dutti Maroc",
-      "description": "Soft split-suede penny loafers in warm tobacco brown. Adds effortless Mediterranean elegance to tailored trousers."
+      "description": "Supple split-suede penny loafers with low-profile leather soles. Adds understated European charm to tailoring."
     },
     {
       "id": "mp_sho_004",
@@ -396,7 +396,7 @@
         "#F8F9FA",
         "#202020"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_sho_004.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_sho_004.png",
       "affiliateUrl": "https://www.adidas.co.ma/fr/search?q=samba+og&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -404,7 +404,7 @@
         "street_anchor"
       ],
       "partnerName": "Adidas Maroc",
-      "description": "Iconic full-grain leather trainer with grey suede T-toe overlay and dark amber gum-rubber outsole."
+      "description": "Full-grain leather upper with iconic suede T-toe overlay and dark amber gum-rubber outsole."
     },
     {
       "id": "mp_out_001",
@@ -422,7 +422,7 @@
       "colors": [
         "#C19A6B"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_out_001.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_out_001.png",
       "affiliateUrl": "https://www.massimodutti.com/ma/search?q=camel+wool+coat&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -431,7 +431,7 @@
         "weather_cold"
       ],
       "partnerName": "Massimo Dutti Maroc",
-      "description": "Structured wool-blend overcoat with tailored lapels and horn-effect buttons. Instantly polishes hoodies and tees."
+      "description": "Structured wool-blend tailoring with notched lapels in camel. Instantly elevates tees and knitwear into polished looks."
     },
     {
       "id": "mp_out_002",
@@ -449,7 +449,7 @@
       "colors": [
         "#D8C4B6"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_out_002.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_out_002.png",
       "affiliateUrl": "https://shop.mango.com/ma/fr/search?kw=trench+beige&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -457,7 +457,7 @@
         "neutral_foundation"
       ],
       "partnerName": "Mango Maroc",
-      "description": "Water-repellent cotton gabardine trench with tortoiseshell buttons and tie belt. Timeless transitional Moroccan layering."
+      "description": "Water-repellent cotton-blend gabardine with tortoiseshell buttons and belt tie. Timeless transitional layering."
     },
     {
       "id": "mp_out_003",
@@ -475,7 +475,7 @@
       "colors": [
         "#1F2421"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_out_003.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_out_003.png",
       "affiliateUrl": "https://www.bershka.com/ma/q/blouson%20bomber?utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -483,7 +483,7 @@
         "street_anchor"
       ],
       "partnerName": "Bershka Maroc",
-      "description": "Midweight matte flight nylon with sleeve utility pocket. Builds crisp boxy volume over slim or wide trousers."
+      "description": "Midweight flight nylon with utility sleeve detail. Creates sharp boxy volume over slim or wide-leg bottoms."
     },
     {
       "id": "mp_acc_001",
@@ -501,7 +501,7 @@
       "colors": [
         "#1A1A1A"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_acc_001.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_acc_001.png",
       "affiliateUrl": "https://www.massimodutti.com/ma/search?q=leather+belt+black&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -509,7 +509,7 @@
         "neutral_foundation"
       ],
       "partnerName": "Massimo Dutti Maroc",
-      "description": "30mm smooth bovine leather strap paired with brushed silver buckle hardware to anchor tucked shirts."
+      "description": "Smooth cowhide leather strap paired with a brushed silver rectangular buckle to anchor tucked shirts."
     },
     {
       "id": "mp_acc_002",
@@ -527,7 +527,7 @@
       "colors": [
         "#1B365D"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_acc_002.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_acc_002.png",
       "affiliateUrl": "https://www.pullandbear.com/ma/fr/q/casquette%20marine?utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -535,7 +535,7 @@
         "cool_palette"
       ],
       "partnerName": "Pull&Bear Maroc",
-      "description": "Low-profile six-panel washed navy cotton twill with back metal clasp adjuster for effortless off-duty styling."
+      "description": "Clean six-panel low-profile washed navy twill cap with curved visor and tonal strap adjuster."
     },
     {
       "id": "mp_acc_003",
@@ -554,7 +554,7 @@
         "#F3EFE0",
         "#1C2D42"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_acc_003.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_acc_003.png",
       "affiliateUrl": "https://www.stradivarius.com/ma/en/search?q=canvas+tote+bag&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -562,7 +562,7 @@
         "neutral_foundation"
       ],
       "partnerName": "Stradivarius Maroc",
-      "description": "Structured heavyweight ecru canvas with contrast navy straps. Practical, sculptural, and spacious for city errands."
+      "description": "Structured heavyweight cotton canvas tote with contrast navy webbing handles for daily city movement."
     },
     {
       "id": "mp_jwl_001",
@@ -581,7 +581,7 @@
       "colors": [
         "#C0C0C0"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_jwl_001.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_jwl_001.png",
       "affiliateUrl": "https://www.zara.com/ma/en/search?searchTerm=silver+chain+necklace&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -589,7 +589,7 @@
         "jewelry_anchor"
       ],
       "partnerName": "Zara Maroc",
-      "description": "Clean silver-tone curb link chain that adds sharp metallic polish at the neckline of tees and open shirts."
+      "description": "Tarnish-resistant brushed silver-tone curb link chain that adds clean metallic polish at the collarbone."
     },
     {
       "id": "mp_jwl_002",
@@ -609,7 +609,7 @@
         "#2B2B2B",
         "#D1D5DB"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_jwl_002.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_jwl_002.png",
       "affiliateUrl": "https://www.jumia.ma/catalog/?q=seiko+5+field+watch&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -617,7 +617,10 @@
         "jewelry_anchor"
       ],
       "partnerName": "Jumia Maroc",
-      "description": "Brushed stainless steel mechanical field watch with luminous markers and olive nylon strap. Built for daily versatility."
+      "description": "Automatic mechanical movement encased in brushed surgical stainless steel with luminous hands and olive nylon strap.",
+      "checkoutMode": "whatsapp_cod",
+      "whatsappNumber": "212600000000",
+      "promoCode": "FITTED10"
     },
     {
       "id": "mp_jwl_003",
@@ -636,7 +639,7 @@
         "#0F0F0F",
         "#D4AF37"
       ],
-      "imageAsset": null,
+      "imageAsset": "assets/missing_pieces/mp_jwl_003.png",
       "remoteImageUrl": "https://cdn.jsdelivr.net/gh/33N3S/fitted-config@main/images/mp_jwl_003.png",
       "affiliateUrl": "https://www.jumia.ma/catalog/?q=bague+chevaliere+onyx+noir&utm_source=fitted&utm_medium=app&utm_campaign=missing_piece",
       "gapTags": [
@@ -644,7 +647,10 @@
         "jewelry_anchor"
       ],
       "partnerName": "Atelier Casa · Jumia Maroc",
-      "description": "Flush-set black onyx stone in gold-plated sterling silver. Understated statement ring crafted for modern tailoring."
+      "description": "Flush-set natural black onyx stone framed in a warm gold-plated signet band crafted by Casablanca artisans.",
+      "checkoutMode": "whatsapp_cod",
+      "whatsappNumber": "212600000000",
+      "promoCode": "FITTED10"
     }
   ]
 }
